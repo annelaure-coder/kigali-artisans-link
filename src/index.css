@@ -17,24 +17,37 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Rwanda-inspired color palette */
+    --primary: 142 85% 25%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 142 85% 35%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 47 100% 65%;
+    --secondary-foreground: 222.2 84% 4.9%;
+
+    --accent: 210 100% 45%;
+    --accent-foreground: 0 0% 100%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
-
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --ring: 142 85% 25%;
+
+    /* Custom gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 85% 25%), hsl(142 85% 35%));
+    --gradient-secondary: linear-gradient(135deg, hsl(47 100% 65%), hsl(47 100% 75%));
+    --gradient-hero: linear-gradient(135deg, hsl(142 85% 25%), hsl(210 100% 45%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(142 10% 98%));
+
+    /* Custom shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(142 85% 25% / 0.3);
+    --shadow-card: 0 4px 20px -4px hsl(142 85% 25% / 0.15);
+    --shadow-glow: 0 0 40px hsl(142 85% 35% / 0.4);
 
     --radius: 0.5rem;
 
